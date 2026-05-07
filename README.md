@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">👋 Hola, soy José Martín</h1>
 
-<!--
-**jos-martin/jos-martin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Desarrollador · Estudiante de Ingeniería Informática</b>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mí
+- 🎓 Estudiando Ingeniería Informática en la UNED  
+- 💡 Me encanta entender cómo funcionan las cosas por dentro  
+
+---
+
+## 🛠️ Stack principal
+**Lenguajes:**  
+`Python` · `Java` · `C` · `JavaScript`
+
+**Herramientas:**  
+`Git` · `Linux` · `VSCode` · `IntelliJ`  
+
+---
+
+## 📊 Estadísticas
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jos-martin&show_icons=true&theme=tokyonight" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jos-martin&layout=compact&theme=tokyonight" height="150">
+</p>
+
+---
+
+## 📬 Conecta conmigo
+- GitHub: **@jos-martin**
