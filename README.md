@@ -23,8 +23,10 @@
 
 ## 📊 Estadísticas
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jos-martin&show_icons=true&theme=tokyonight" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jos-martin&layout=compact&theme=tokyonight" height="150">
+  <img src="[https://github-readme-stats.vercel.app/api?username=jos-martin&show_icons=true&theme=tokyonight" height="150](https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api?username=jos-martin&show_icons=true&theme=tokyonight
+)">
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jos-martin&layout=compact&theme=tokyonight" height="150](https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api/top-langs/?username=jos-martin&layout=compact&theme=tokyonight
+)">
 </p>
 
 ---
