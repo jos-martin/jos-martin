@@ -23,14 +23,12 @@
 
 ## 📊 Estadísticas
 <p align="center">
-  <img 
-    src="https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api?username=jos-martin&show_icons=true&theme=tokyonight&cache_seconds=7200" 
-    height="150"
-  >
-  <img 
-    src="https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api/top-langs/?username=jos-martin&layout=compact&theme=tokyonight&cache_seconds=7200" 
-    height="150"
-  >
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jos-martin&theme=tokyonight" height="180">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jos-martin&theme=tokyonight" height="150">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jos-martin&theme=tokyonight" height="150">
 </p>
 
 ---
